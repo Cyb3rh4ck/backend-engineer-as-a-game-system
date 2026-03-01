@@ -1,0 +1,4 @@
+type: specs.openrewrite.org/v1beta/recipe
+name: io.cyberhack.wellgroundedjavadeveloper.Java21Upgrade
+recipeList:
+  - org.openrewrite.java.migrate.UpgradeToJava21
